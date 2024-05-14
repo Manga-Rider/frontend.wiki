@@ -1,1 +1,2 @@
-Welcome to the frontend wiki!
+- [Main idea](https://github.com/Manga-Rider/frontend/wiki/Main-idea)
+- [Target Audience](https://github.com/Manga-Rider/frontend/wiki/Target-Audience)
