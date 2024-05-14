@@ -1,2 +1,4 @@
 - [Main idea](https://github.com/Manga-Rider/frontend/wiki/Main-idea)
+- [Examples of other projects](https://github.com/Manga-Rider/frontend/wiki/Examples-of-other-projects)
 - [Target Audience](https://github.com/Manga-Rider/frontend/wiki/Target-Audience)
+- [UI UX design ideas](https://github.com/Manga-Rider/frontend/wiki/UI-UX-design-ideas)
